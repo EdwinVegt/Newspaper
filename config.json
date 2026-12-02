@@ -1,0 +1,26 @@
+{
+  "newspaperName": "The Hogwarts Chronicle",
+  "motto": "TRUTH · KNOWLEDGE · MAGIC",
+  "roleplayYear": 1890,
+  "timeZone": "Europe/Amsterdam",
+  "staffAccountIds": [
+    "36d9ee899555361fdd0f3885f0714874",
+    "cfd2040cf46b87b0459d4e0a2bdacebe"
+  ],
+  "initialEditorAccountIds": [],
+  "object": {
+    "modelPath": "/Game/Environment/WorldEvents/ReadAllAboutIt/Meshes/SM_WE_NewspaperStack_SML.SM_WE_NewspaperStack_SML",
+    "scale": 1,
+    "zOffset": 0,
+    "collision": true,
+    "promptHeight": 55,
+    "streamRange": 8000
+  },
+  "interactionRange": 250,
+  "placementRange": 650,
+  "rotationStep": 15,
+  "maxIssues": 100,
+  "maxPages": 12,
+  "maxSpots": 100,
+  "enableTestEdition": true
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Newspaper",
+  "version": "0.5.2",
+  "private": true,
+  "mafiahub": {
+    "serverScripts": [
+      "server/main.js"
+    ],
+    "clientScripts": [
+      "client/main.js"
+    ],
+    "files": [
+      "ui/**"
+    ],
+    "priority": 50
+  }
+}
